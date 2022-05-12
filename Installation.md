@@ -17,5 +17,5 @@ path). If you don’t move all the configuration folders/files, then, on startup
 ## Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
 
-## Multiple panels / Toolbars
-Multiple panels are allowed without any special requisite. Note all panels will use by default the same cache.
+## Multiple panels
+Multiple panels (toolbars) are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing).
