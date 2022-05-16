@@ -5,6 +5,7 @@ The error will warn about script files not being found, although they are in pla
 **This is not an script error but an SMP feature to avoid scripts blocking the entire software** (please don't report it). It's common for processor intensive tasks which require more time to finish (just press continue). Clicking stop the script will crash the panel.
 
 ![Warning](https://user-images.githubusercontent.com/83307074/168666894-07541858-6a65-401d-ab41-517a3f1d69d1.PNG)
+ 
 
  Since some operations may need more time than usual, to avoid seeing the popup, it’s recommended to change the timer at configuration.
 
