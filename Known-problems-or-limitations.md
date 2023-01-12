@@ -1,4 +1,4 @@
-## Spider Monkey Panel may crash -without known reason- at startup when trying to install the script
+## Spider Monkey Panel may crash -without known reason- at startup when trying to load the script on a panel
 The error will warn about script files not being found, although they are in place. This is due to incorrect relative path handling on some systems. In such case, take a look at the ’_switchPaths.zip’, decompress it and follow its instructions. Scripts will be automatically edited to use absolute paths at script loading, thus fixing the problem. The cmd file (.bat) will have to be rerun on future playlist manager updates. Obviously this is only a workaround and a proper fix is expected on posterior SMP releases.
 
 ## Spider Monkey Panel may show a warning popup about a script being unresponsive
