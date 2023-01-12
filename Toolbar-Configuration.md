@@ -3,9 +3,7 @@ Some of my scripts make use of a universal buttons framework which allows to dis
 
 # Adding and removing buttons
 New buttons can be added within foobar by pressing right click on it (anywhere). All can be found at 'Add buttons\Search':
-* GRAPH 
-* WEIGHT
-* DYNGENRE 
+* Standard buttons (a set of 3 predefined buttons).
 * Customizable button. 
 
 Having multiple instances of the same button(s) is also allowed, although it only makes sense when using the customizable button.
