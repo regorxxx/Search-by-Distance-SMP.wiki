@@ -3,10 +3,10 @@ Some of my scripts make use of a universal buttons framework which allows to dis
 
 # Adding and removing buttons
 New buttons can be added within foobar by pressing right click on it (anywhere). All can be found at 'Add buttons':
-* **Fingerprint:** audio fingerprint related tools. Like [Fingerprint-Tools-SMP](https://github.com/regorxxx/Fingerprint-Tools-SMP).
+* **Fingerprint:** audio fingerprint related tools. Like [Fingerprint-Tools-SMP](https://github.com/regorxxx/Fingerprint-Tools-SMP) (not included here).
 * **Others:** others tools without specific category.
 * **Output devices:** tools related to output devices. Like [Device-Priority-SMP](https://github.com/regorxxx/Device-Priority-SMP) (not included here).
-* **ListenBrainz:** ListenBrainz related tools. Like [ListenBrainz-SMP](https://github.com/regorxxx/ListenBrainz-SMP).
+* **ListenBrainz:** ListenBrainz related tools. Like [ListenBrainz-SMP](https://github.com/regorxxx/ListenBrainz-SMP) (not included here).
 * **Playlist:** playlist related tools.
 * **Playlist Tools:** the 'Swiss-knife' button containing a lot of tools and sub-menus. Like [Playlist-Tools-SMP](https://github.com/regorxxx/Playlist-Tools-SMP) (not included here).
 * **Search:** tools to create playlists by similarity. (i.e. this script)
