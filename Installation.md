@@ -19,3 +19,11 @@ When the script finds it’s being loaded within a portable installation, it wil
 
 ## Multiple panels
 Multiple panels (toolbars) are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing).
+
+## Updating from older script versions
+There is nothing special to do but following the standard installation steps and overwriting all ciles as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
+
+## Nightly versions
+it's possible to download the more recent version directly from the repository, instead of the releases page. In such case it's possible that some changes are not fully tested; the list of "unreleased" changes is always shown -and updated- at the [changelog](https://github.com/regorxxx/Search-by-Distance-SMP/blob/main/CHANGELOG.md). The installation instructions are the same than the other cases.
+
+![image](https://user-images.githubusercontent.com/83307074/212145898-407646da-237b-4dae-b8c5-59e7e13f3751.png)
