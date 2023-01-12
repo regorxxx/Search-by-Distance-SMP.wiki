@@ -17,6 +17,9 @@ path). If you don’t move all the configuration folders/files, then, on startup
 ## Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
 
+## Installation along Buttons framework compatible scripts
+When using this script along [Playlist-Tools-SMP](https://github.com/regorxxx/Playlist-Tools-SMP) or other button tools, you may want to use the button within the toolbar (instead of an independent panel). To do so skip loading the button file within a panel and go to [Toolbar Configuration](https://github.com/regorxxx/Search-by-Distance-SMP/wiki/Toolbar-Configuration) for further instructions.
+
 ## Multiple panels
 Multiple panels (toolbars) are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing).
 
