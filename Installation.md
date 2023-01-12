@@ -1,7 +1,7 @@
 # Scripts files and dependencies
 **Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
 
-Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’buttons_toolbar.js’ into a SMP panel within foobar.
+Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’buttons_toolbar.js’ **[(*)](https://github.com/regorxxx/Device-Priority-SMP/wiki/Installation#installation-along-buttons-framework-compatible-scripts)** into a SMP panel within foobar.
 
 * For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
 * For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
