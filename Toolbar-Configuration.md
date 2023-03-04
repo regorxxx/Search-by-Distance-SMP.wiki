@@ -3,12 +3,13 @@ Some of my scripts make use of a universal buttons framework which allows to dis
 
 # Adding and removing buttons
 New buttons can be added within foobar by pressing right click on it (anywhere). All can be found at 'Add buttons':
-* **Fingerprint:** audio fingerprint related tools. Like [Fingerprint-Tools-SMP](https://github.com/regorxxx/Fingerprint-Tools-SMP) (not included here).
+* **Fingerprint:** audio fingerprint related tools. Like [Fingerprint-Tools-SMP](https://github.com/regorxxx/Fingerprint-Tools-SMP) (download separately).
 * **Others:** others tools without specific category.
-* **Output devices:** tools related to output devices. Like [Device-Priority-SMP](https://github.com/regorxxx/Device-Priority-SMP) (not included here).
-* **ListenBrainz:** ListenBrainz related tools. Like [ListenBrainz-SMP](https://github.com/regorxxx/ListenBrainz-SMP) (not included here).
+* **Output devices:** tools related to output devices. Like [Device-Priority-SMP](https://github.com/regorxxx/Device-Priority-SMP) (download separately).
+* **Last.fm:** Last.fm related tools. Like [foo-last-list-SMP](https://github.com/L3v3L/foo-last-list-smp) (download separately).
+* **ListenBrainz:** ListenBrainz related tools. Like [ListenBrainz-SMP](https://github.com/regorxxx/ListenBrainz-SMP) (download separately).
 * **Playlist:** playlist related tools.
-* **Playlist Tools:** the 'Swiss-knife' button containing a lot of tools and sub-menus. Like [Playlist-Tools-SMP](https://github.com/regorxxx/Playlist-Tools-SMP) (not included here).
+* **Playlist Tools:** the 'Swiss-knife' button containing a lot of tools and sub-menus. Like [Playlist-Tools-SMP](https://github.com/regorxxx/Playlist-Tools-SMP) (download separately).
 * **Search:** tools to create playlists by similarity. (i.e. this script)
 * **Tags:** tagging related tools.
 
