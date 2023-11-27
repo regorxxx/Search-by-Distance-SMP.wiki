@@ -6,7 +6,7 @@ New buttons can be added within foobar by pressing right click on it (anywhere).
 * **Fingerprint:** audio fingerprint related tools. Like [Fingerprint-Tools-SMP](https://github.com/regorxxx/Fingerprint-Tools-SMP) (download separately).
 * **Others:** others tools without specific category.
 * **Output devices:** tools related to output devices. Like [Device-Priority-SMP](https://github.com/regorxxx/Device-Priority-SMP) (download separately).
-* **Last.fm:** Last.fm related tools. Like [foo-last-list-SMP](https://github.com/L3v3L/foo-last-list-smp) (download separately).
+* **Last.fm:** Last.fm related tools. Like [Playlist-Tools-SMP](https://github.com/regorxxx/Playlist-Tools-SMP) (download separately).
 * **ListenBrainz:** ListenBrainz related tools. Like [ListenBrainz-SMP](https://github.com/regorxxx/ListenBrainz-SMP) (download separately).
 * **Playlist:** playlist related tools.
 * **Playlist Tools:** the 'Swiss-knife' button containing a lot of tools and sub-menus. Like [Playlist-Tools-SMP](https://github.com/regorxxx/Playlist-Tools-SMP) (download separately).
